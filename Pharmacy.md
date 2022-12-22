@@ -8,5 +8,4 @@
 -	сброс информации;
 -	выход; 
 
-![диаграмма вариантов](https://user-images.githubusercontent.com/98614159/209115563-a8000fa6-9dd0-40ba-a104-2b842607dcb8.png)
 
